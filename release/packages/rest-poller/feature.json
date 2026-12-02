@@ -1,0 +1,7 @@
+{
+  "name": "rest-poller",
+  "owner": "jonas-berg",
+  "stage": "beta",
+  "summary": "Polls REST endpoints on a fixed interval and emits pages of rows.",
+  "contact": "jonas.berg@example.com"
+}

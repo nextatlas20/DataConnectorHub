@@ -1,0 +1,7 @@
+{
+  "name": "kafka-sink",
+  "owner": "lena-fischer",
+  "stage": "draft",
+  "summary": "Publishes connector output to a Kafka topic.",
+  "contact": "lena.fischer@example.com"
+}

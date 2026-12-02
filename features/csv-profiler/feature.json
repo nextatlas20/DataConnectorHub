@@ -1,0 +1,7 @@
+{
+  "name": "csv-profiler",
+  "owner": "tomas-novak",
+  "stage": "alpha",
+  "summary": "Profiles delimiter, header and column types of CSV drops.",
+  "contact": "tomas.novak@example.com"
+}

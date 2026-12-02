@@ -1,0 +1,7 @@
+{
+  "name": "vector-cache",
+  "owner": "arun-patel",
+  "stage": "ga",
+  "summary": "Caches embedding vectors for repeated similarity lookups.",
+  "contact": "arun.patel@example.com"
+}

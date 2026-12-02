@@ -1,0 +1,7 @@
+{
+  "name": "parquet-writer",
+  "owner": "sofia-rossi",
+  "stage": "alpha",
+  "summary": "Writes partitioned parquet files to the landing zone.",
+  "contact": "sofia.rossi@example.com"
+}

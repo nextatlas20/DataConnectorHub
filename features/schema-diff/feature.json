@@ -1,0 +1,7 @@
+{
+  "name": "schema-diff",
+  "owner": "priya-nair",
+  "stage": "ga",
+  "summary": "Compares two table schemas and reports breaking changes.",
+  "contact": "priya.nair@example.com"
+}

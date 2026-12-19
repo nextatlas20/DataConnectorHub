@@ -1,0 +1,7 @@
+{
+  "name": "geo-enricher",
+  "owner": "nadia-haddad",
+  "stage": "alpha",
+  "summary": "Enriches address records with geocoded coordinates.",
+  "contact": "nadia.haddad@example.com"
+}

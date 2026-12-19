@@ -1,0 +1,7 @@
+{
+  "name": "sftp-bridge",
+  "owner": "dan-okafor",
+  "stage": "beta",
+  "summary": "Transfers partner drop files over SFTP into the landing zone.",
+  "contact": "dan.okafor@example.com"
+}
